@@ -1,0 +1,5 @@
+[10:19:03] A refers to autonomous systems capable of reasoning, planning and taking.
+[10:19:08] proactive multi-step actions to achieve goals with minimal human oversight.
+[10:19:13] Unliked reactive chatbots, agent AI uses large
+[10:19:18] language models and external tools to independently solve complex
+[10:19:23] task, correct mistakes and interact with digital environments.
